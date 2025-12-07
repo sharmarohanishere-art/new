@@ -1,0 +1,25 @@
+<svg width="512" height="1024" viewBox="0 0 444 1020" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="FlashRDP lightning mark">
+  <defs>
+    <linearGradient id="boltBase" x1="120" y1="10" x2="340" y2="1010" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#58B6FF"/>
+      <stop offset="0.55" stop-color="#3D85F0"/>
+      <stop offset="1" stop-color="#1F5DDA"/>
+    </linearGradient>
+    <linearGradient id="boltHighlight" x1="60" y1="110" x2="250" y2="560" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7DCCFF"/>
+      <stop offset="1" stop-color="#5CB0FF" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="boltShadow" x1="240" y1="260" x2="390" y2="860" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1E4CC0" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#173C9F" stop-opacity="0.95"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#boltBase)" d="M286 8L188 128L402 128L230 300L430 310L214 528L360 528L150 784L280 784L140 998L176 784L12 784L206 528L24 518L220 300L34 290L210 128L64 128L198 8Z"/>
+  <path fill="url(#boltHighlight)" d="M198 8L286 8L210 128L64 128L198 8Z"/>
+  <path fill="url(#boltHighlight)" d="M34 290L220 300L24 518L206 528L34 290Z"/>
+  <path fill="url(#boltHighlight)" d="M12 784L176 784L140 998L12 784Z"/>
+  <path fill="url(#boltShadow)" d="M402 128L230 300L430 310L402 128Z"/>
+  <path fill="url(#boltShadow)" d="M430 310L214 528L360 528L430 310Z"/>
+  <path fill="url(#boltShadow)" d="M360 528L150 784L280 784L360 528Z"/>
+  <path fill="#2E6CE0" fill-opacity="0.38" d="M280 784L176 784L206 528L214 528L280 784Z"/>
+</svg>

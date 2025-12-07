@@ -1,0 +1,9 @@
+<svg width="128" height="128" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="cloudBlue" x1="20" y1="20" x2="120" y2="108" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#1D4ED8"/>
+    </linearGradient>
+  </defs>
+  <path d="M92 58C88.5 43.5 75.5 32 60 32c-12.9 0-24.1 7.7-28.8 19C21.9 52 15 59.6 15 69c0 10.5 8.5 19 19 19h53c12 0 22-9.3 22-21 0-10.6-8.1-19.4-17-22z" fill="url(#cloudBlue)"/>
+</svg>
